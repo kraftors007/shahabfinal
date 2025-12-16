@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: white;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3F4F6; /* gray-100 */
+  margin: 0; 
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #D1D5DB; /* gray-300 */
+  border-radius: 3px;
+  border: none; 
+}
+
+::-webkit-scrollbar-button {
+  display: none; 
+}
+
+
+
+
+
+ /* scrollerbar css  */
+ 
+/* 2px thin scrollbar */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 6px !important;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: #bfbfbf;
+  border-radius: 10px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #9e9e9e;
+}
+
+
+
+@media (min-width: 120px) {
+  .thin-scrollbar::-webkit-scrollbar{
+    width: 4px !important;
+  }
+  .mrr{
+    padding-right: 8px;
+  }
+}
+
+/* >= 1358 px -> px-10 (40px) */
+@media (min-width: 1358px) {
+  .search-wrapper {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  .mrr{
+    padding-right: 18px;
+  }
+  .thin-scrollbar::-webkit-scrollbar{
+    width: 6px !important;
+  }
+  .minwidth{
+    width: 100%;
+  }
+}
+
+/* >= 1510 px -> px-20 (80px) */
+@media (min-width: 1510px) {
+  .search-wrapper {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+  .minwidth{
+    width: 80%;
+  }
+}
+
+/* >= 1700 px -> px-30 (120px) */
+@media (min-width: 1700px) {
+  .search-wrapper {
+    padding-left: 7.5rem;
+    padding-right: 7.5rem;
+  }
+}
+
+/* >= 1840 px -> px-45 (180px) */
+@media (min-width: 1840px) {
+  .search-wrapper {
+    padding-left: 11.25rem;
+    padding-right: 11.25rem;
+  }
+  .minwidth{
+    width: 75%;
+  }
+}
+
+/* >= 2050 px -> px-70 (280px) */
+@media (min-width: 2050px) {
+  .search-wrapper {
+    padding-left: 17.5rem;
+    padding-right: 17.5rem;
+  }
+}
+
+
+
+/* Hide scrollbar for all browsers */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+
+.logo-gradient {
+    background: linear-gradient(90deg, orange, gold 45%, rgb(74, 144, 226) 75%, rgb(0, 102, 204)) text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    font-weight: 800;
+    font-family: Montserrat, sans-serif;
+    border: none;
+    letter-spacing: -0.01em;
+}
+.logo-now {
+    color: rgb(184, 134, 11);
+    font-weight: 800;
+    font-family: Montserrat, sans-serif;
+    border: none;
+    letter-spacing: 0.02em;
+}
+.uppercase {
+    text-transform: uppercase;
+}
+
+@media (min-width: 2050) {
+  .minwidth {
+    width: 68%;
+  }
+}
+
+input[type="checkbox"]:checked::before {
+  content: '✔';
+  color: #ffffff;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
